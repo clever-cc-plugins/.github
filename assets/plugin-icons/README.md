@@ -19,6 +19,7 @@ Source SVGs for each plugin's `plugins/<name>/.claude-plugin/icon.png`. Every ic
 | cc-handoff | Page with outgoing arrow |
 | cc-chime   | Bell                     |
 | cc-chef    | Chef's hat               |
+| cc-visuals | Framed picture           |
 
 Each plugin repo carries two copies:
 
