@@ -19,7 +19,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/plugins-9-F97316?style=flat-square&labelColor=404040" alt="9 plugins" />
-  <img src="https://img.shields.io/badge/skills-64-F97316?style=flat-square&labelColor=404040" alt="64 skills" />
+  <img src="https://img.shields.io/badge/skills-65-F97316?style=flat-square&labelColor=404040" alt="65 skills" />
   <img src="https://img.shields.io/badge/license-MIT-404040?style=flat-square" alt="MIT License" />
 </p>
 
@@ -34,7 +34,7 @@ Each plugin lives in its own repo and ships through this marketplace. The plugin
 | <img src="https://raw.githubusercontent.com/clever-cc-plugins/.github/main/assets/plugin-icons/cc-config.svg" width="48" height="48" alt="" /><br />[**cc-config**](https://github.com/clever-cc-plugins/cc-config)    | _for developers_ | Bootstraps and audits a best-practice Claude Code configuration with hardened permissions, formatter hooks, and cost-optimization defaults.                                                              |
 | <img src="https://raw.githubusercontent.com/clever-cc-plugins/.github/main/assets/plugin-icons/cc-concept.svg" width="48" height="48" alt="" /><br />[**cc-concept**](https://github.com/clever-cc-plugins/cc-concept) | _for marketers_  | The strategic frame before the content: positioning, campaign concepts, channel strategy, content strategy, SEO keyword plans, and go-to-market plans that the `cc-content` skills then execute against. |
 | <img src="https://raw.githubusercontent.com/clever-cc-plugins/.github/main/assets/plugin-icons/cc-content.svg" width="48" height="48" alt="" /><br />[**cc-content**](https://github.com/clever-cc-plugins/cc-content) | _for marketers_  | A content studio in slash commands: brand onboarding, LinkedIn drafts, blog articles, sample curation, and more.                                                                                         |
-| <img src="https://raw.githubusercontent.com/clever-cc-plugins/.github/main/assets/plugin-icons/cc-visuals.svg" width="48" height="48" alt="" /><br />[**cc-visuals**](https://github.com/clever-cc-plugins/cc-visuals) | _for marketers_  | Turns ideas and texts into finished visuals in your own design: LinkedIn posts as images, documents, or series, and graphics for articles and documents, drawn and checked.                              |
+| <img src="https://raw.githubusercontent.com/clever-cc-plugins/.github/main/assets/plugin-icons/cc-visuals.svg" width="48" height="48" alt="" /><br />[**cc-visuals**](https://github.com/clever-cc-plugins/cc-visuals) | _for marketers_  | Turns ideas and texts into finished visuals in your own design: LinkedIn posts as images, documents, or series, graphics for articles and documents, and designed PDF documents, drawn and checked.      |
 | <img src="https://raw.githubusercontent.com/clever-cc-plugins/.github/main/assets/plugin-icons/cc-career.svg" width="48" height="48" alt="" /><br />[**cc-career**](https://github.com/clever-cc-plugins/cc-career)    | _for you_        | The strategic frame before the coaching: a career plan, an uplevel roadmap, and a personal-branding strategy that the `cc-coach` skills coach against.                                                   |
 | <img src="https://raw.githubusercontent.com/clever-cc-plugins/.github/main/assets/plugin-icons/cc-coach.svg" width="48" height="48" alt="" /><br />[**cc-coach**](https://github.com/clever-cc-plugins/cc-coach)       | _for you_        | Live coaching conversations on career, life, networking, presentations, and productivity. No plan required, and richer when `cc-career` is installed.                                                    |
 | <img src="https://raw.githubusercontent.com/clever-cc-plugins/.github/main/assets/plugin-icons/cc-chef.svg" width="48" height="48" alt="" /><br />[**cc-chef**](https://github.com/clever-cc-plugins/cc-chef)          | _for you_        | Grounded everyday recipes from a mood, your fridge, or a dish name, plus reworking, personal dietary guidelines, and export to recipe apps.                                                              |
@@ -47,7 +47,7 @@ Each plugin lives in its own repo and ships through this marketplace. The plugin
 - **cc-career**: `/cc-career:career-onboarding` · `/cc-career:career-plan` · `/cc-career:personal-branding-strategy` · `/cc-career:career-performance-review`
 - **cc-coach**: `/cc-coach:career-coach` · `/cc-coach:life-coach` · `/cc-coach:networking-coach` · `/cc-coach:presentation-coach` · +3 more
 - **cc-chef**: `/cc-chef:chef-onboarding` · `/cc-chef:create-recipe` · `/cc-chef:rework-recipe` · `/cc-chef:export-recipe` · +3 more
-- **cc-visuals**: `/cc-visuals:visuals-onboarding` · `/cc-visuals:social-post` · `/cc-visuals:text-graphics`
+- **cc-visuals**: `/cc-visuals:visuals-onboarding` · `/cc-visuals:social-post` · `/cc-visuals:text-graphics` · `/cc-visuals:pdf-document`
 - **cc-handoff**: `/cc-handoff:handoff` · `/cc-handoff:handoff-install`
 - **cc-chime**: runs automatically on the `Stop` and `Notification` hooks, with no commands to invoke
 
