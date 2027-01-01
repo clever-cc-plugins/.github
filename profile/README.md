@@ -19,7 +19,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/plugins-9-F97316?style=flat-square&labelColor=404040" alt="9 plugins" />
-  <img src="https://img.shields.io/badge/skills-67-F97316?style=flat-square&labelColor=404040" alt="67 skills" />
+  <img src="https://img.shields.io/badge/skills-68-F97316?style=flat-square&labelColor=404040" alt="68 skills" />
   <img src="https://img.shields.io/badge/license-MIT-404040?style=flat-square" alt="MIT License" />
 </p>
 
@@ -41,7 +41,7 @@ Each plugin lives in its own repo and ships through this marketplace. The plugin
 | <img src="https://raw.githubusercontent.com/clever-cc-plugins/.github/main/assets/plugin-icons/cc-handoff.svg" width="48" height="48" alt="" /><br />[**cc-handoff**](https://github.com/clever-cc-plugins/cc-handoff) | _for developers_ | Hands work off between machines or sessions: it writes a `HANDOFF.md` snapshot and documents the pickup convention in `CLAUDE.md`.                                                                       |
 | <img src="https://raw.githubusercontent.com/clever-cc-plugins/.github/main/assets/plugin-icons/cc-chime.svg" width="48" height="48" alt="" /><br />[**cc-chime**](https://github.com/clever-cc-plugins/cc-chime)       | _ambient_        | Plays an audio cue when Claude finishes a turn or needs your input. It has no commands and just runs.                                                                                                    |
 
-- **cc-config**: `/cc-config:bootstrapping-config` · `/cc-config:auditing-config`
+- **cc-config**: `/cc-config:bootstrapping-config` · `/cc-config:auditing-config` · `/cc-config:devils-advocate`
 - **cc-concept**: `/cc-concept:strategy-onboarding` · `/cc-concept:positioning` · `/cc-concept:campaign-concept` · `/cc-concept:gtm-plan` · +12 more
 - **cc-content**: `/cc-content:content-onboarding` · `/cc-content:linkedin-post` · `/cc-content:blog-article` · `/cc-content:samples-curation` · `/cc-content:session-wrap` · +18 more
 - **cc-career**: `/cc-career:career-onboarding` · `/cc-career:career-plan` · `/cc-career:personal-branding-strategy` · `/cc-career:career-performance-review`
